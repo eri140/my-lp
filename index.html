@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ソウジャパン株式会社 | Global Trade & Strategic Consulting</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Noto+Sans+JP:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__en">SOW JAPAN</span>
+        <span class="logo__ja">ソウジャパン株式会社</span>
+      </a>
+      <nav class="nav" aria-label="メインナビゲーション">
+        <ul class="nav__list">
+          <li><a href="#mission">Mission</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#strengths">Strengths</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#contact" class="nav__btn">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <ul>
+        <li><a href="#mission" class="mobile-nav__link">Mission</a></li>
+        <li><a href="#services" class="mobile-nav__link">Services</a></li>
+        <li><a href="#strengths" class="mobile-nav__link">Strengths</a></li>
+        <li><a href="#process" class="mobile-nav__link">Process</a></li>
+        <li><a href="#contact" class="mobile-nav__link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+
+    <!-- Background layers -->
+    <div class="hero__canvas" aria-hidden="true">
+      <!-- Animated gradient orbs -->
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__orb hero__orb--3"></div>
+
+      <!-- World map line art -->
+      <svg class="hero__worldmap" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <!-- Lat/Lon grid -->
+        <g stroke="currentColor" stroke-width="0.4" fill="none" opacity="0.45">
+          <line x1="167" y1="0" x2="167" y2="500"/>
+          <line x1="333" y1="0" x2="333" y2="500"/>
+          <line x1="500" y1="0" x2="500" y2="500"/>
+          <line x1="667" y1="0" x2="667" y2="500"/>
+          <line x1="833" y1="0" x2="833" y2="500"/>
+          <line x1="0" y1="83" x2="1000" y2="83"/>
+          <line x1="0" y1="167" x2="1000" y2="167"/>
+          <line x1="0" y1="250" x2="1000" y2="250" stroke-width="0.7"/>
+          <line x1="0" y1="333" x2="1000" y2="333"/>
+          <line x1="0" y1="417" x2="1000" y2="417"/>
+        </g>
+        <!-- Continent outlines -->
+        <g stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round">
+          <!-- North America -->
+          <path d="M 69,50 L 222,33 L 347,50 L 353,119 L 317,128 L 295,155 L 278,181 L 258,183 L 235,185 L 208,194 L 183,175 L 175,161 L 155,136 L 155,114 L 130,94 L 108,83 Z"/>
+          <!-- Greenland -->
+          <path d="M 311,44 L 353,36 L 375,56 L 356,81 L 328,86 L 311,67 Z"/>
+          <!-- South America -->
+          <path d="M 280,228 L 295,219 L 333,217 L 370,240 L 403,267 L 392,306 L 378,330 L 353,344 L 325,400 L 308,397 L 282,356 L 275,300 L 278,252 Z"/>
+          <!-- Europe -->
+          <path d="M 475,150 L 488,125 L 500,114 L 508,108 L 530,97 L 542,86 L 550,69 L 578,53 L 611,53 L 639,56 L 667,56 L 667,83 L 650,92 L 639,97 L 625,111 L 611,133 L 597,150 L 580,153 L 564,144 L 553,144 L 542,144 L 525,136 L 508,136 L 497,144 Z"/>
+          <!-- UK (simplified) -->
+          <path d="M 479,111 L 484,103 L 490,108 L 489,120 L 483,122 Z"/>
+          <!-- Africa -->
+          <path d="M 453,211 L 456,194 L 464,178 L 475,161 L 486,153 L 508,147 L 540,147 L 569,147 L 597,150 L 608,161 L 614,186 L 614,217 L 625,228 L 639,228 L 622,258 L 614,278 L 611,300 L 597,347 L 569,350 L 556,344 L 542,322 L 536,300 L 531,264 L 519,247 L 503,239 L 481,233 L 453,233 Z"/>
+          <!-- Asia mainland -->
+          <path d="M 572,133 L 583,125 L 600,133 L 608,150 L 622,169 L 639,175 L 653,183 L 667,183 L 686,189 L 700,189 L 708,203 L 714,228 L 728,219 L 742,197 L 756,189 L 775,189 L 792,194 L 806,200 L 819,197 L 833,186 L 836,183 L 836,175 L 839,161 L 847,150 L 856,136 L 861,133 L 875,128 L 892,125 L 911,106 L 928,92 L 945,83 L 961,72 L 975,64 L 1000,61 L 966,56 L 917,50 L 889,50 L 850,50 L 806,50 L 778,50 L 750,53 L 722,53 L 694,56 L 667,56 L 639,56 L 611,69 L 597,83 L 583,108 L 583,125 Z"/>
+          <!-- Indian subcontinent detail -->
+          <path d="M 700,189 L 708,203 L 714,228 L 703,233 L 694,219 L 686,200 L 692,194 Z"/>
+          <!-- Southeast Asia peninsula -->
+          <path d="M 756,189 L 764,200 L 767,217 L 761,228 L 756,228 L 753,217 L 753,200 Z"/>
+          <!-- Japan -->
+          <path d="M 922,125 L 930,117 L 939,125 L 936,142 L 928,147 L 919,139 Z"/>
+          <!-- Australia -->
+          <path d="M 817,311 L 840,297 L 861,289 L 878,283 L 897,286 L 914,297 L 928,319 L 922,344 L 906,356 L 889,356 L 872,350 L 861,344 L 844,344 L 825,347 L 817,336 Z"/>
+          <!-- New Zealand (simplified) -->
+          <path d="M 958,378 L 961,369 L 967,375 L 964,383 Z"/>
+        </g>
+        <!-- Subtle dots at major cities/hubs -->
+        <g fill="currentColor" opacity="0.6">
+          <circle cx="528" cy="128" r="2.5"/><!-- London -->
+          <circle cx="514" cy="150" r="2"/><!-- Madrid -->
+          <circle cx="540" cy="150" r="2"/><!-- Rome -->
+          <circle cx="583" cy="133" r="2"/><!-- Istanbul -->
+          <circle cx="614" cy="178" r="2"/><!-- Dubai -->
+          <circle cx="692" cy="197" r="2"/><!-- Mumbai -->
+          <circle cx="769" cy="208" r="2"/><!-- Singapore -->
+          <circle cx="833" cy="172" r="2.5"/><!-- Shanghai -->
+          <circle cx="900" cy="139" r="2.5"/><!-- Tokyo -->
+          <circle cx="556" cy="139" r="2"/><!-- Athens -->
+          <circle cx="300" cy="155" r="2"/><!-- New York -->
+          <circle cx="231" cy="175" r="2"/><!-- Los Angeles -->
+          <circle cx="536" cy="183" r="2"/><!-- Cairo -->
+          <circle cx="750" cy="197" r="2"/><!-- Bangkok -->
+        </g>
+      </svg>
+
+      <!-- Edge vignette to focus center -->
+      <div class="hero__vignette"></div>
+    </div>
+
+    <!-- Main content -->
+    <div class="hero__body" id="heroBody">
+      <p class="hero__eyebrow">
+        <span class="hero__eyebrow-bar"></span>
+        <span>GLOBAL TRADE &amp; STRATEGIC CONSULTING</span>
+        <span class="hero__eyebrow-bar"></span>
+      </p>
+
+      <h1 class="hero__brand">SOW JAPAN</h1>
+
+      <p class="hero__company">ソウジャパン株式会社</p>
+
+      <div class="hero__gem" aria-hidden="true">
+        <span class="hero__gem-line"></span>
+        <span class="hero__gem-diamond"></span>
+        <span class="hero__gem-line"></span>
+      </div>
+
+      <h2 class="hero__tagline">世界をつなぎ、<br class="sp-br">ビジネスの可能性を広げる。</h2>
+
+      <p class="hero__lead">
+        海外調達、輸出入、建築資材、物流、事業開発まで。<br>
+        企業の成長を支える戦略パートナー。
+      </p>
+
+      <div class="hero__actions">
+        <a href="#contact" class="btn-hero btn-hero--gold">お問い合わせ</a>
+        <a href="#services" class="btn-hero btn-hero--ghost">サービスを見る</a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll" aria-hidden="true">
+      <span class="hero__scroll-label">SCROLL</span>
+      <span class="hero__scroll-track"><span class="hero__scroll-pip"></span></span>
+    </div>
+  </section>
+
+  <!-- ===== MISSION ===== -->
+  <section class="mission section" id="mission">
+    <div class="container">
+      <div class="mission__wrap">
+        <span class="overline">OUR MISSION</span>
+        <h2 class="mission__heading">私たちの使命</h2>
+        <p class="mission__statement">
+          企業が抱える「調達」「物流」「海外展開」<br class="pc-br">
+          「建築プロジェクト」の課題を解決し、<br class="pc-br">
+          新たな価値を創造すること。
+        </p>
+        <div class="mission__rule" aria-hidden="true"></div>
+        <p class="mission__body">
+          私たちは単なる仲介会社ではなく、国内外のネットワークと実務経験を活かし、<br class="pc-br">
+          構想から実行まで伴走するコンサルティングファームです。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services section" id="services">
+    <!-- Dark navy background with ambient orbs for glassmorphism to catch -->
+    <div class="services__bg" aria-hidden="true">
+      <div class="services__ambient services__ambient--1"></div>
+      <div class="services__ambient services__ambient--2"></div>
+    </div>
+    <div class="container">
+      <header class="sec-head sec-head--light">
+        <span class="overline overline--gold">SERVICES</span>
+        <h2 class="sec-title sec-title--light">専門サービス</h2>
+        <p class="sec-lead sec-lead--muted">貴社の課題に合わせた3つの専門領域で支援します。</p>
+      </header>
+
+      <div class="services__grid">
+
+        <article class="glass-card fade-in">
+          <div class="glass-card__index">01</div>
+          <h3 class="glass-card__title">Strategic Trade<br>Consulting</h3>
+          <p class="glass-card__desc">輸出入・グローバル調達の戦略設計から実行まで一貫支援</p>
+          <ul class="glass-card__list">
+            <li>輸出入支援</li>
+            <li>海外メーカー開拓</li>
+            <li>OEM・ODM支援</li>
+            <li>国際物流設計</li>
+          </ul>
+          <div class="glass-card__footer">
+            <span class="glass-card__more">詳しく見る →</span>
+          </div>
+        </article>
+
+        <article class="glass-card fade-in">
+          <div class="glass-card__index">02</div>
+          <h3 class="glass-card__title">Construction<br>Consulting</h3>
+          <p class="glass-card__desc">建築資材の最適調達とプロジェクトコスト削減を実現</p>
+          <ul class="glass-card__list">
+            <li>建築資材調達</li>
+            <li>コスト最適化</li>
+            <li>サプライヤー選定</li>
+            <li>プロジェクト支援</li>
+          </ul>
+          <div class="glass-card__footer">
+            <span class="glass-card__more">詳しく見る →</span>
+          </div>
+        </article>
+
+        <article class="glass-card fade-in">
+          <div class="glass-card__index">03</div>
+          <h3 class="glass-card__title">Global Business<br>Development</h3>
+          <p class="glass-card__desc">海外市場への参入・アライアンス構築で新たな成長機会を創出</p>
+          <ul class="glass-card__list">
+            <li>海外販路開拓</li>
+            <li>企業マッチング</li>
+            <li>新規事業支援</li>
+            <li>アライアンス構築</li>
+          </ul>
+          <div class="glass-card__footer">
+            <span class="glass-card__more">詳しく見る →</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOUNDER PROFILE ===== -->
+  <section class="president section" id="president">
+    <div class="container">
+      <header class="sec-head">
+        <span class="overline">FOUNDER PROFILE</span>
+        <h2 class="sec-title">代表メッセージ</h2>
+      </header>
+      <div class="president__layout">
+
+        <!-- Left: Photo + Contact -->
+        <div class="president__left fade-in">
+          <div class="president__card">
+            <div class="president__photo-wrap">
+              <img src="president.jpg" alt="代表取締役 牧 恵理子" class="president__photo">
+            </div>
+            <div class="president__id">
+              <p class="president__name-ja">牧 恵理子</p>
+              <p class="president__name-en">Eriko Maki</p>
+              <p class="president__position">代表取締役 / Representative Director</p>
+              <p class="president__company-name">ソウジャパン株式会社</p>
+            </div>
+          </div>
+
+          <div class="president__contact">
+            <div class="president__contact-row">
+              <span class="pct-label">所在地</span>
+              <span class="pct-val">〒104-0061 東京都中央区銀座1丁目12番4号<br>N&amp;E BLD.6F</span>
+            </div>
+            <div class="president__contact-row">
+              <span class="pct-label">TEL</span>
+              <a href="tel:050-3743-8826" class="pct-val pct-val--link">050-3743-8826</a>
+            </div>
+            <div class="president__contact-row">
+              <span class="pct-label">Mobile</span>
+              <a href="tel:090-8070-2644" class="pct-val pct-val--link">090-8070-2644</a>
+            </div>
+            <div class="president__contact-row">
+              <span class="pct-label">E-mail</span>
+              <a href="mailto:sowjapan@nifty.com" class="pct-val pct-val--link">sowjapan@nifty.com</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Message + Business -->
+        <div class="president__right fade-in">
+          <p class="president__message">
+            グローバルビジネスの現場において、企業が直面する課題は多岐にわたります。海外調達のリスク管理、複雑な物流設計、文化・言語の壁を超えたパートナー開拓——これらを単独で解決することは容易ではありません。
+          </p>
+          <p class="president__message">
+            ソウジャパン株式会社は、「ただ繋ぐ」のではなく「共に考え、共に実行する」ことを信念としています。アジア、中国、韓国、ベトナムを中心とした豊富なネットワークと長年の実務経験を活かし、お客様の課題に正面から向き合ってまいります。
+          </p>
+          <p class="president__message">
+            ビジネスの可能性は、国境を越えた先に広がっています。皆様の挑戦を、全力でサポートする所存です。
+          </p>
+
+          <div class="president__business">
+            <h3 class="president__biz-heading">
+              <span class="president__biz-bar"></span>事業内容
+            </h3>
+            <ul class="president__biz-list">
+              <li>
+                <span class="president__biz-cat">輸出入・貿易事業</span>
+                <span class="president__biz-sub">中国・韓国・ベトナム</span>
+              </li>
+              <li>
+                <span class="president__biz-cat">建築コンサルタント</span>
+              </li>
+              <li>
+                <span class="president__biz-cat">大規模補助金申請サポート</span>
+              </li>
+              <li>
+                <span class="president__biz-cat">為替レート手数料削減コンサルティング</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="president__sig">
+            <div class="president__sig-line"></div>
+            <div class="president__sig-text">
+              <span>代表取締役</span>
+              <strong>牧 恵理子</strong>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STRENGTHS ===== -->
+  <section class="strengths section" id="strengths">
+    <div class="container">
+      <header class="sec-head">
+        <span class="overline">OUR STRENGTHS</span>
+        <h2 class="sec-title">選ばれる4つの理由</h2>
+      </header>
+      <div class="str-grid">
+
+        <div class="str-item fade-in">
+          <span class="str-item__bg-num" aria-hidden="true">01</span>
+          <div class="str-item__inner">
+            <div class="str-item__num">01</div>
+            <h3 class="str-item__title">グローバル<br>ネットワーク</h3>
+            <p class="str-item__text">アジアを中心とした海外企業との連携により、多様なビジネス機会を創出します。</p>
+          </div>
+        </div>
+
+        <div class="str-item fade-in">
+          <span class="str-item__bg-num" aria-hidden="true">02</span>
+          <div class="str-item__inner">
+            <div class="str-item__num">02</div>
+            <h3 class="str-item__title">実行力</h3>
+            <p class="str-item__text">戦略立案だけで終わらず、調達・物流・契約・運用まで実務を支援します。</p>
+          </div>
+        </div>
+
+        <div class="str-item fade-in">
+          <span class="str-item__bg-num" aria-hidden="true">03</span>
+          <div class="str-item__inner">
+            <div class="str-item__num">03</div>
+            <h3 class="str-item__title">ワンストップ<br>対応</h3>
+            <p class="str-item__text">複数の専門分野を横断し、貴社に最適な解決策を提供します。</p>
+          </div>
+        </div>
+
+        <div class="str-item fade-in">
+          <span class="str-item__bg-num" aria-hidden="true">04</span>
+          <div class="str-item__inner">
+            <div class="str-item__num">04</div>
+            <h3 class="str-item__title">スピード</h3>
+            <p class="str-item__text">市場環境の変化に迅速に対応し、意思決定から実行までを加速します。</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONSULTATION ===== -->
+  <section class="consult section">
+    <div class="container">
+      <header class="sec-head">
+        <span class="overline">CONSULTATION</span>
+        <h2 class="sec-title">ご相談いただく内容</h2>
+        <p class="sec-lead">こんなお悩みをお持ちの企業様はお気軽にご相談ください。</p>
+      </header>
+      <div class="consult__grid">
+        <div class="consult__item fade-in"><i class="consult__icon" aria-hidden="true"></i>海外から資材を調達したい</div>
+        <div class="consult__item fade-in"><i class="consult__icon" aria-hidden="true"></i>輸出入ビジネスを始めたい</div>
+        <div class="consult__item fade-in"><i class="consult__icon" aria-hidden="true"></i>建築コストを見直したい</div>
+        <div class="consult__item fade-in"><i class="consult__icon" aria-hidden="true"></i>物流体制を改善したい</div>
+        <div class="consult__item fade-in"><i class="consult__icon" aria-hidden="true"></i>海外企業との提携先を探したい</div>
+        <div class="consult__item fade-in"><i class="consult__icon" aria-hidden="true"></i>新規事業を立ち上げたい</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOREX CONSULTING ===== -->
+  <section class="forex section" id="forex">
+    <div class="forex__bg" aria-hidden="true">
+      <div class="forex__orb forex__orb--1"></div>
+      <div class="forex__orb forex__orb--2"></div>
+    </div>
+    <div class="container">
+      <div class="forex__inner">
+
+        <!-- Left: Main content -->
+        <div class="forex__main fade-in">
+          <span class="overline overline--gold">FOREX CONSULTING</span>
+          <h2 class="forex__title">
+            海外送金・輸入決済の<br>為替コストを<br class="sp-br">見直しませんか？
+          </h2>
+          <p class="forex__lead">
+            御社では海外送金や輸入決済の際、銀行から提示された為替レートをそのまま利用されていませんか。
+          </p>
+          <p class="forex__body">
+            実は、多くの企業が気付かないまま<strong>年間数百万円から数千万円規模の為替コスト</strong>を負担しているケースがあります。
+          </p>
+          <p class="forex__body">
+            私たちは相場を予測するサービスではなく、現在の送金コスト、為替スプレッド、ヘッジコスト、取引通貨の設計を<strong>第三者の立場から分析し、改善余地を無料で診断</strong>します。
+          </p>
+          <p class="forex__body">
+            銀行を否定するサービスではありません。現在の取引条件が本当に最適かを可視化し、利益改善の可能性を診断するコンサルティングサービスです。
+          </p>
+
+          <!-- Case study -->
+          <div class="forex__case">
+            <p class="forex__case-label">改善事例 / Case Study</p>
+            <div class="forex__case-nums">
+              <span class="forex__case-before">約1,200万円</span>
+              <svg class="forex__case-arrow" viewBox="0 0 40 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 8 H34 M28 2 L36 8 L28 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="forex__case-after">約400万円</span>
+            </div>
+            <p class="forex__case-desc">年間送金コストの改善実績（実例）</p>
+          </div>
+        </div>
+
+        <!-- Right: Target companies card + CTA -->
+        <div class="forex__side fade-in">
+          <div class="forex__card">
+            <div class="forex__card-header">
+              <span class="forex__card-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M16 6 Q20 11 20 16 Q20 21 16 26 Q12 21 12 16 Q12 11 16 6Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                  <path d="M2 16 H30" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M4 10 Q10 12 16 12 Q22 12 28 10" stroke="currentColor" stroke-width="1"/>
+                  <path d="M4 22 Q10 20 16 20 Q22 20 28 22" stroke="currentColor" stroke-width="1"/>
+                </svg>
+              </span>
+              <h3 class="forex__card-title">特に効果が期待できる企業</h3>
+            </div>
+            <ul class="forex__card-list">
+              <li>海外から原材料を輸入している企業</li>
+              <li>海外子会社を保有している企業</li>
+              <li>年間数億円以上の外貨決済がある企業</li>
+              <li>複数通貨で取引している企業</li>
+            </ul>
+            <div class="forex__free-label">
+              <span>診 断</span>
+              <strong>無 料</strong>
+            </div>
+            <a href="#contact" class="btn-forex">
+              <span class="btn-forex__main">無料診断受付中</span>
+              <span class="btn-forex__sub">まずはお気軽にご相談ください →</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section class="process section" id="process">
+    <div class="container">
+      <header class="sec-head">
+        <span class="overline">PROCESS</span>
+        <h2 class="sec-title">ご支援の流れ</h2>
+      </header>
+      <div class="process__track">
+        <div class="process__line" aria-hidden="true"></div>
+
+        <div class="process__step fade-in">
+          <div class="process__node"><span>01</span></div>
+          <h3>ご相談</h3>
+          <p>課題・目標をヒアリング。まずはお気軽にご連絡ください。</p>
+        </div>
+
+        <div class="process__step fade-in">
+          <div class="process__node"><span>02</span></div>
+          <h3>課題分析</h3>
+          <p>現状調査・市場分析を行い、根本課題を明確化します。</p>
+        </div>
+
+        <div class="process__step fade-in">
+          <div class="process__node"><span>03</span></div>
+          <h3>戦略立案</h3>
+          <p>最適な解決策と実行ロードマップを策定します。</p>
+        </div>
+
+        <div class="process__step fade-in">
+          <div class="process__node"><span>04</span></div>
+          <h3>実行支援</h3>
+          <p>調達・物流・交渉・契約まで実務レベルで伴走します。</p>
+        </div>
+
+        <div class="process__step fade-in">
+          <div class="process__node"><span>05</span></div>
+          <h3>継続的な<br>フォロー</h3>
+          <p>定期レビューを通じ、継続的な改善を支援します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="contact__bg" aria-hidden="true">
+      <div class="contact__ambient contact__ambient--1"></div>
+      <div class="contact__ambient contact__ambient--2"></div>
+    </div>
+    <div class="container">
+      <div class="contact__inner">
+        <span class="overline overline--gold">CONTACT</span>
+        <h2 class="contact__title">ビジネスの可能性を、世界へ。</h2>
+        <p class="contact__lead">
+          まずはお気軽にご相談ください。<br>
+          ソウジャパン株式会社が貴社の課題解決をサポートします。
+        </p>
+
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="form__row">
+            <div class="form__field">
+              <label for="company">会社名 <abbr title="必須" class="req">*</abbr></label>
+              <input type="text" id="company" name="company" placeholder="例）株式会社○○" required>
+            </div>
+            <div class="form__field">
+              <label for="name">お名前 <abbr title="必須" class="req">*</abbr></label>
+              <input type="text" id="name" name="name" placeholder="例）山田 太郎" required>
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="form__field">
+              <label for="email">メールアドレス <abbr title="必須" class="req">*</abbr></label>
+              <input type="email" id="email" name="email" placeholder="例）info@example.com" required>
+            </div>
+            <div class="form__field">
+              <label for="tel">電話番号</label>
+              <input type="tel" id="tel" name="tel" placeholder="例）03-0000-0000">
+            </div>
+          </div>
+          <div class="form__field form__field--full">
+            <label for="service">ご興味のあるサービス</label>
+            <select id="service" name="service">
+              <option value="">選択してください</option>
+              <option value="trade">Strategic Trade Consulting</option>
+              <option value="construction">Construction Consulting</option>
+              <option value="bizdev">Global Business Development</option>
+              <option value="other">その他</option>
+            </select>
+          </div>
+          <div class="form__field form__field--full">
+            <label for="message">お問い合わせ内容 <abbr title="必須" class="req">*</abbr></label>
+            <textarea id="message" name="message" rows="5" placeholder="ご相談内容をご記入ください" required></textarea>
+          </div>
+          <div class="form__submit">
+            <button type="submit" class="btn-submit">送信する</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__main">
+      <div class="footer__brand">
+        <p class="footer__logo">SOW JAPAN</p>
+        <p class="footer__logo-ja">ソウジャパン株式会社</p>
+        <p class="footer__tag">Global Trade & Strategic Consulting</p>
+      </div>
+      <nav class="footer__nav" aria-label="フッターナビゲーション">
+        <ul>
+          <li><a href="#mission">Mission</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#strengths">Strengths</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2025 SOW JAPAN Co., Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
